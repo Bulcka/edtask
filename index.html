@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Лунегов Игорь— frontend-разработчик</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f6;--surface:#fff;--ink:#14213d;--muted:#56637a;--line:#d5dce6;--accent:#2f5bea;--accent-ink:#fff;--mark:#f2b632;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1724;--surface:#182234;--ink:#e8edf6;--muted:#9aa8bf;--line:#2a3750;--accent:#7a9bff;--accent-ink:#0f1724;--mark:#f2b632;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1724;--surface:#182234;--ink:#e8edf6;--muted:#9aa8bf;--line:#2a3750;--accent:#7a9bff;--accent-ink:#0f1724;--mark:#f2b632;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Onest,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:24px 20px 64px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+.top span{color:var(--muted);font-size:15px}
+button{font:inherit;cursor:pointer}
+.theme{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.hero{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:center;padding:8px 0 40px;border-bottom:2px solid var(--ink)}
+.photo{width:200px;height:200px;border-radius:50%;overflow:hidden;border:3px solid var(--ink);background:var(--mark)}
+.photo svg{display:block;width:100%;height:100%}
+h1{font:700 clamp(30px,6vw,52px)/1.08 Unbounded,system-ui,sans-serif;margin:0 0 12px;letter-spacing:-.02em}
+.role{font-size:20px;margin:0 0 14px;color:var(--muted)}
+.lead{margin:0;max-width:56ch}
+section{padding:40px 0 0}
+h2{font:700 22px/1.2 Unbounded,system-ui,sans-serif;margin:0 0 6px}
+.hint{color:var(--muted);margin:0 0 18px;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-weight:500;transition:background .15s,color .15s,border-color .15s}
+.chip:hover{border-color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px 32px;margin-top:22px}
+.lv{display:grid;gap:6px}
+.lv b{display:flex;justify-content:space-between;font-weight:500}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .7s ease}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:6px;padding:22px;transition:opacity .2s,transform .2s}
+.card.dim{opacity:.35}
+.card.hit{border-left-color:var(--mark)}
+.card h3{margin:0 0 4px;font:600 18px/1.3 Onest,system-ui,sans-serif}
+.card .meta{color:var(--muted);font-size:14px;margin:0 0 10px}
+.card p{margin:0 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+.tags li{font-size:13px;border:1px solid var(--line);border-radius:4px;padding:2px 8px;color:var(--muted)}
+.links{display:flex;gap:16px;font-weight:600}
+.edu{display:grid;gap:14px}
+.edu div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.edu time{color:var(--muted)}
+.edu b{font-weight:600}
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.contacts a,.contacts button{display:block;text-align:left;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:14px 16px;text-decoration:none}
+.contacts a:hover,.contacts button:hover{border-color:var(--accent)}
+.contacts small{display:block;color:var(--muted);font-size:13px}
+.note{margin-top:40px;padding:12px 16px;background:var(--surface);border:1px dashed var(--line);border-radius:6px;color:var(--muted);font-size:14px}
+@media (max-width:640px){.hero{grid-template-columns:1fr;text-align:left}.photo{width:140px;height:140px}.edu div{grid-template-columns:1fr;gap:2px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>Резюме · пример</span><button class="theme" id="theme" type="button" aria-label="Переключить тему">Тёмная тема</button></div>
+
+  <header class="hero">
+    <div class="photo" role="img" aria-label="Фото Анны Соколовой (заглушка)">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><circle cx="100" cy="78" r="34" fill="#14213d"/><path d="M30 200c4-48 36-70 70-70s66 22 70 70z" fill="#14213d"/><text x="100" y="92" text-anchor="middle" font-family="Unbounded,sans-serif" font-weight="700" font-size="30" fill="#f2b632">АС</text></svg>
+    </div>
+    <div>
+      <h1>Лунегов Игорь</h1>
+      <p class="role">Frontend-разработчик</p>
+      <p class="lead">Делаю быстрые и понятные интерфейсы. Люблю доступность, аккуратную типографику и код, который легко читать через полгода.</p>
+    </div>
+  </header>
+
+  <section aria-labelledby="sk">
+    <h2 id="sk">Навыки</h2>
+    <p class="hint">Нажмите на навык — проекты, где он использовался, подсветятся.</p>
+    <div class="chips" id="chips"></div>
+    <div class="levels" id="levels"></div>
+  </section>
+
+  <section aria-labelledby="pr">
+    <h2 id="pr">Проекты</h2>
+    <p class="hint">Ссылки в примере ведут на заглушки — замените их на свои.</p>
+    <div class="projects">
+      <article class="card" data-skills="HTML,CSS,JavaScript,Доступность">
+        <h3>Трекер привычек</h3>
+        <p class="meta">Личный проект, 2025</p>
+        <p>Веб-приложение для ежедневных привычек: отметки по дням, серии, график за месяц. Работает офлайн и открывается за секунду.</p>
+        <ul class="tags"><li>JavaScript</li><li>CSS</li><li>PWA</li></ul>
+        <div class="links"><a href="https://github.com/">Код на GitHub</a><a href="https://example.com/">Демо</a></div>
+      </article>
+      <article class="card" data-skills="React,TypeScript,CSS,Git">
+        <h3>Каталог для школьной библиотеки</h3>
+        <p class="meta">Командный проект, 2024</p>
+        <p>Поиск книг с фильтрами и записью на выдачу. Я отвечала за интерфейс и доступность, команда из четырёх человек.</p>
+        <ul class="tags"><li>React</li><li>TypeScript</li><li>REST API</li></ul>
+        <div class="links"><a href="https://github.com/">Код на GitHub</a><a href="https://example.com/">Демо</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="ed">
+    <h2 id="ed">Образование</h2>
+    <div class="edu" style="margin-top:18px">
+      <div><time>2023–2027</time><span><b>Бакалавриат, «Информатика и вычислительная техника»</b><br>УРГЭУ синх</span></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ct">
+    <h2 id="ct">Контакты</h2>
+    <div class="contacts" style="margin-top:18px">
+      <button type="button" id="mail" data-v="Lunegov@example.com"><small>Почта (нажмите, чтобы скопировать)</small><span id="mailt">Lunegov@example.com</span></button>
+      <a href="https://t.me/"><small>Telegram</small>@example</a>
+      <a href="https://github.com/"><small>GitHub</small>github.com/example</a>
+      <a href="https://www.linkedin.com/"><small>LinkedIn</small>linkedin.com/in/example</a>
+    </div>
+  </section>
+
+
+</div>
+
+<script>
+(function(){
+  var skills=[["HTML",90],["CSS",85],["JavaScript",80],["TypeScript",65],["React",70],["Git",75],["Доступность",70]];
+  var chips=document.getElementById('chips'),levels=document.getElementById('levels');
+  var cards=[].slice.call(document.querySelectorAll('.card'));
+  var active=null;
+  skills.forEach(function(s){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=s[0];b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',function(){
+      active=(active===s[0])?null:s[0];
+      [].forEach.call(chips.children,function(c){c.setAttribute('aria-pressed',String(c.textContent===active))});
+      cards.forEach(function(c){
+        var has=active&&c.dataset.skills.split(',').indexOf(active)>-1;
+        c.classList.toggle('hit',!!has);c.classList.toggle('dim',!!active&&!has);
+      });
+    });
+    chips.appendChild(b);
+    var d=document.createElement('div');d.className='lv';
+    d.innerHTML='<b><span>'+s[0]+'</span><span>'+s[1]+'%</span></b><div class="bar"><i data-w="'+s[1]+'"></i></div>';
+    levels.appendChild(d);
+  });
+  requestAnimationFrame(function(){setTimeout(function(){[].forEach.call(document.querySelectorAll('.bar i'),function(i){i.style.width=i.dataset.w+'%'})},150)});
+
+  var root=document.documentElement,tb=document.getElementById('theme');
+  function isDark(){var t=root.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+  function label(){tb.textContent=isDark()?'Светлая тема':'Тёмная тема'}
+  tb.addEventListener('click',function(){root.setAttribute('data-theme',isDark()?'light':'dark');label()});
+  label();
+
+  var mail=document.getElementById('mail'),mt=document.getElementById('mailt');
+  mail.addEventListener('click',function(){
+    var v=mail.dataset.v;
+    function done(){mt.textContent='Скопировано';setTimeout(function(){mt.textContent=v},1500)}
+    try{navigator.clipboard.writeText(v).then(done,function(){location.href='mailto:'+v})}catch(e){location.href='mailto:'+v}
+  });
+})();
+</script>
+</body>
+</html>
